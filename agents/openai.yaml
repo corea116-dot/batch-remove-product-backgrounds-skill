@@ -1,0 +1,4 @@
+interface:
+  display_name: "Batch Local Photo Editing"
+  short_description: "Local backgrounds, portrait crops, and final combined outputs"
+  default_prompt: "Use $batch-remove-product-backgrounds to process a local photo folder without cloud upload: remove backgrounds, crop portraits below the lower lip, or create one _final output with both crop and white-background removal applied."
